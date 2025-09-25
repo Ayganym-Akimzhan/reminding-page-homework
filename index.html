@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-color: rgb(150, 162, 158);
+        font-family: sans-serif;
+      }
+      .phone {
+        display: flex;
+        flex-direction: column;
+        background-color: #eeecf8;
+        height: 900px;
+        width: 400px;
+        gap: 20px;
+        padding: 10px;
+        padding-top: 15px;
+      }
+      .blue {
+        color: rgb(38, 150, 248);
+        margin-left: 330px;
+      }
+      .blue:hover {
+        color: black;
+      }
+      .write {
+        background-color: #e4e3e9;
+        height: 30px;
+        border: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 10px;
+      }
+      .write-1 img {
+        width: 30px;
+        height: 30px;
+      }
+      .big {
+        font-weight: 800;
+        font-size: 30px;
+        margin-left: 80px;
+      }
+      .input {
+        background-color: #e4e3e9;
+        border: none;
+        font-size: 15px;
+      }
+      .box1 {
+        background-color: #ffffff;
+        height: 90px;
+        width: 180px;
+        border-radius: 10px;
+        display: flex;
+
+        overflow: hidden;
+        padding: 5px;
+      }
+      .box-img {
+        display: flex;
+        flex-direction: column;
+      }
+      .icon {
+        width: 45px;
+        height: 45px;
+      }
+      .box1:hover {
+        filter: brightness(70%);
+      }
+      .boxes-1,
+      .boxes-2 {
+        gap: 20px;
+      }
+      .star-icon {
+        display: flex;
+      }
+      .gray {
+        color: gray;
+      }
+      .star {
+        background-color: #ffffff;
+        height: 190px;
+        width: 380px;
+        border-radius: 10px;
+        overflow: hidden;
+        padding: 5px;
+        display: flex;
+
+        gap: 10px;
+      }
+      .star-icon {
+        margin-top: 15px;
+      }
+      .star-text {
+        line-height: 20px;
+        height: 100px;
+        width: 320px;
+        border-bottom: 1px solid gray;
+      }
+      .bb {
+        margin-bottom: -7px;
+      }
+      .blue-text {
+        color: rgb(38, 150, 248);
+        font-weight: 600;
+        font-size: 17px;
+        margin-top: 15px;
+      }
+      .spusok {
+        display: flex;
+        background-color: #ffffff;
+        height: 50px;
+        width: 380px;
+        gap: 10px;
+        justify-content: flex-start;
+        align-items: center;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .one {
+        width: 40px;
+        height: 40px;
+        margin-left: 140px;
+      }
+      .last-end {
+        display: flex;
+        margin-top: 200px;
+        justify-content: space-between;
+      }
+      .last-end-1,
+      .last-end-2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .last-end-1:hover {
+        background-color: #e4e3e9;
+        border-radius: 20px;
+      }
+      .last-end-2 :hover {
+        background-color: #e4e3e9;
+        border-radius: 20px;
+      }
+      .new {
+        color: rgb(38, 150, 248);
+        font-weight: 600;
+      }
+      .new:hover {
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="phone">
+      <div class="pravit">
+        <span class="blue">Править</span>
+      </div>
+
+      <fieldset class="write">
+        <div class="write-1">
+          <img src="images/search-lupa.jpg" />
+          <input type="text" class="input" placeholder="Поиск" />
+        </div>
+        <img src="images/микрофон.jpg" />
+      </fieldset>
+
+      <div class="boxes-1" style="display: flex">
+        <div class="box1">
+          <div class="box-img">
+            <img class="icon" src="images/twenty-four.jpg" />
+
+            <p class="gray">Сегодня</p>
+          </div>
+          <div class="big">
+            <span> 1</span>
+          </div>
+        </div>
+        <div class="box1">
+          <div class="box-img">
+            <img class="icon" src="images/в планах.jpg" />
+
+            <p class="gray">В планах</p>
+          </div>
+          <div class="big">
+            <span> 1</span>
+          </div>
+        </div>
+      </div>
+      <div class="boxes-2" style="display: flex">
+        <div class="box1">
+          <div class="box-img">
+            <img class="icon" src="images/все.jpg " />
+            <p class="gray">Все</p>
+          </div>
+          <div class="big">
+            <span>1</span>
+          </div>
+        </div>
+        <div class="box1">
+          <div class="box-img">
+            <img class="icon" src="images/завершено.jpg" />
+
+            <p class="gray">Завершено</p>
+          </div>
+        </div>
+      </div>
+      <div class="star">
+        <div class="star-icon">
+          <img class="icon" src="images/увед.jpg" />
+        </div>
+        <div class="star-text">
+          <h4 class="bb">Больше о Напоминаниях</h4>
+          <p class="gray">
+            Чтобы использовать все новые <br />функции бкоснитесь кнопки "Обно-
+          </p>
+          <div class="blue-text">
+            <span>Обновить Напоминания</span>
+          </div>
+        </div>
+      </div>
+      <div class="end">
+        <h2>Мои списки</h2>
+        <div class="spusok">
+          <img class="icon" src="images/список.jpg" />
+          <span style="font-weight: 600"> Новый список</span>
+          <img class="one" src="images/one.jpg" />
+        </div>
+      </div>
+      <div class="last-end">
+        <div class="last-end-1">
+          <img src="images/добавить.jpg" />
+          <span class="new"> Напоминание </span>
+        </div>
+        <div class="last-end-2">
+          <span class="new"> Добавить </span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
